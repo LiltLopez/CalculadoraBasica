@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="operaciones">
+        <item>Suma</item>
+        <item>Resta</item>
+        <item>Multiplicación</item>
+        <item>División</item>
+        <item>Exponente</item>
+        <item>Raíz cuadrada</item>
+    </string-array>
+    <string name="app_name">Calculadora Básica</string>
+    <string name="calcular">Calcular</string>
+    <string name="error_division_cero">
+        No se puede dividir entre cero
+    </string>
+    <string name="error_numero">
+        Ingrese valores numéricos válidos
+    </string>
+    <string name="numero1">Número 1</string>
+    <string name="numero2">Número 2</string>
+    <string name="resultado">Resultado:</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar"/>
+</resources>

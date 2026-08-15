@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+array operaciones
+id btnCalcular
+id edtNumero1
+id edtNumero2
+id spOperacion
+id txtResultado
+layout activity_main
+string app_name
+string calcular
+string error_division_cero
+string error_numero
+string numero1
+string numero2
+string resultado
+style AppTheme
